@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wens-top-up.netlify.app/sitemap.xml

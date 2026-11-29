@@ -1,284 +1,137 @@
 <!DOCTYPE html>
-<html lang="ht">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wens Top Up | Rechaj jwèt ak kat vityèl</title>
-<meta name="description" content="Wens Top Up: rechaj jwèt (Free Fire, PUBG, Roblox...), kat kado vityèl ak sèvis dijital. Kòmande rapid sou WhatsApp.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<html lang="fr">
+<head>  
+<meta name="google-site-verification" content="CPg7A3eLa8bp3KiB6yDRygbt04lQx41uZgPSmNpcmWw" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b18">
+<title>Wens Top Up | Recharges gaming et cartes virtuelles</title>
+<meta name="description" content="Wens Top Up : plateforme dédiée aux recharges gaming, cartes virtuelles et services numériques. Découvrez notre vitrine officielle.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://wens-top-up.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wens Top Up">
+<meta property="og:title" content="Wens Top Up">
+<meta property="og:description" content="Recharges gaming, cartes virtuelles et services numériques.">
+<meta property="og:url" content="https://wens-top-up.netlify.app/">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Wens Top Up","alternateName":["WENS TOP UP","Wens top up","WensTopUp"],"url":"https://wens-top-up.netlify.app/","inLanguage":"fr","contactPoint":{"@type":"ContactPoint","telephone":"+50932167692","contactType":"customer support","availableLanguage":["fr","ht","en"]}}
+</script>
 <style>
-:root{
-  --ink:#14113F; --ink2:#1E1A57; --line:#38327F;
-  --violet:#7B5CFF; --coin:#FFC83D; --mint:#34E3C8;
-  --paper:#F4F2FF; --muted:#B4AFE6;
-  --display:'Unbounded','Trebuchet MS',sans-serif;
-  --body:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;
-}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--ink);color:var(--paper);font-family:var(--body);font-size:1rem;line-height:1.6;-webkit-text-size-adjust:100%}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--coin);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-h1,h2,h3{font-family:var(--display);line-height:1.15;letter-spacing:-.01em}
-h2{font-size:clamp(1.4rem,5vw,2rem);margin-bottom:12px}
-section{padding:56px 0}
-
-/* top bar */
-header{position:sticky;top:0;z-index:20;background:rgba(20,17,63,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{font-family:var(--display);font-weight:800;font-size:1.05rem;text-decoration:none}
-.logo b{color:var(--coin)}
-nav a{margin-left:18px;text-decoration:none;font-weight:500;color:var(--muted);font-size:.95rem}
-nav a:hover{color:var(--paper)}
-@media(max-width:560px){nav a.hide-m{display:none}}
-
-/* hero */
-.hero{padding:40px 0 56px}
-.hero-grid{display:grid;gap:32px;align-items:start}
-@media(min-width:860px){.hero-grid{grid-template-columns:1.05fr .95fr;align-items:center}}
-.hero h1{font-size:clamp(2rem,8.5vw,3.4rem);font-weight:800;margin-bottom:16px}
-.hero h1 span{display:block;color:var(--coin)}
-.hero p.lead{color:var(--muted);font-size:1.08rem;max-width:34ch;margin-bottom:22px}
-.badges{display:flex;flex-wrap:wrap;gap:8px}
-.badge{border:1px solid var(--line);background:var(--ink2);border-radius:999px;padding:6px 14px;font-size:.88rem}
-
-/* order builder: the memorable element */
-.builder{background:var(--paper);color:var(--ink);border-radius:22px;padding:22px;box-shadow:0 0 0 4px var(--violet),0 24px 60px rgba(0,0,0,.45)}
-.builder h2{font-size:1.15rem;color:var(--ink);margin-bottom:4px}
-.builder .sub{font-size:.9rem;color:#5a548f;margin-bottom:16px}
-.builder label,.builder .lbl{display:block;font-weight:700;font-size:.9rem;margin:14px 0 8px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font:inherit;font-weight:500;border:2px solid #cfc9f7;background:#fff;color:var(--ink);border-radius:12px;padding:9px 14px;cursor:pointer;min-height:44px}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--coin);font-weight:700}
-.builder input{width:100%;font:inherit;padding:12px 14px;border:2px solid #cfc9f7;border-radius:12px;background:#fff;color:var(--ink);min-height:48px}
-.builder input:focus{outline:3px solid var(--violet);border-color:var(--violet)}
-.recap{margin-top:16px;padding:12px 14px;border-radius:12px;background:#E7E2FF;font-size:.95rem}
-.go{display:block;width:100%;margin-top:14px;font:inherit;font-weight:700;font-size:1.02rem;border:0;border-radius:14px;background:var(--coin);color:var(--ink);padding:15px;cursor:pointer;min-height:52px;box-shadow:0 4px 0 #c99410}
-.go:active{transform:translateY(3px);box-shadow:0 1px 0 #c99410}
-.note{font-size:.82rem;color:#5a548f;margin-top:10px}
-.err{color:#b3261e;font-size:.88rem;margin-top:8px;min-height:1.2em}
-
-/* catalogue */
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin-top:22px}
-.card{background:var(--ink2);border:1px solid var(--line);border-radius:16px;padding:20px}
-.card .ic{font-size:1.8rem;margin-bottom:8px}
-.card h3{font-size:.98rem;margin-bottom:6px}
-.card p{color:var(--muted);font-size:.93rem}
-.card.big{border-color:var(--violet)}
-
-/* steps */
-.steps{list-style:none;counter-reset:s;display:grid;gap:14px;margin-top:22px}
-@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
-.steps li{counter-increment:s;position:relative;padding:18px 18px 18px 64px;background:var(--ink2);border:1px solid var(--line);border-radius:16px}
-.steps li::before{content:counter(s);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--mint);color:var(--ink);font-family:var(--display);font-weight:800;display:grid;place-items:center}
-.steps b{display:block;margin-bottom:2px}
-.steps span{color:var(--muted);font-size:.93rem}
-
-/* faq */
-details{border-bottom:1px solid var(--line);padding:14px 0}
-summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--coin);font-size:1.3rem;line-height:1}
-details[open] summary::after{content:"–"}
-details p{color:var(--muted);margin-top:8px;max-width:60ch}
-
-/* contact + footer */
-.contact{background:var(--violet);border-radius:24px;padding:32px 24px;text-align:center}
-.contact h2{margin-bottom:8px}
-.contact p{margin-bottom:18px}
-.btn{display:inline-block;text-decoration:none;font-weight:700;background:var(--coin);color:var(--ink);padding:14px 26px;border-radius:14px;box-shadow:0 4px 0 #c99410}
-footer{padding:30px 0 40px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line);margin-top:56px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.go{transition:none}}
+body{background:#080b18;color:white;font-family:Arial,sans-serif}
+header{padding:18px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #263052;position:sticky;top:0;background:#080b18ee;z-index:10}
+.logo{font-size:22px;font-weight:900;color:white}
+.logo span,h1 span,h2 span{color:#8b69ff}
+nav a{color:#bbc5df;text-decoration:none;margin:0 10px;font-size:13px}
+.menu{display:none;background:none;color:white;border:0;font-size:25px}
+.hero{padding:95px 8%;min-height:490px;background:radial-gradient(ellipse at 80% 40%,#30216c 0%,transparent 45%)}
+.tag{color:#9c8aff;font-size:12px;letter-spacing:3px}
+h1{font-size:clamp(43px,8vw,76px);line-height:1.05;margin:22px 0}
+.hero p{color:#aeb9d5;max-width:500px;line-height:1.8}
+.btn{display:inline-block;margin-top:25px;padding:15px 22px;background:linear-gradient(90deg,#397dff,#915aff);color:white;text-decoration:none;border-radius:8px;font-weight:bold}
+section{padding:75px 8%}
+h2{font-size:36px;margin:15px 0}
+.subtitle{color:#aab5d0;line-height:1.8;max-width:650px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.card{background:linear-gradient(145deg,#151d38,#101528);border:1px solid #30395e;border-radius:14px;padding:25px;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:#8b69ff}
+.symbol{font-size:32px;color:#a58aff;margin-bottom:18px}
+.card h3{margin-bottom:12px}
+.card p{font-size:13px;color:#aab5d0;line-height:1.7;margin-bottom:18px}
+.status{display:inline-block;padding:8px 10px;background:#4d411d;color:#f2d17a;border-radius:5px;font-size:11px}
+.update{background:linear-gradient(120deg,#151d3b,#24163d)}
+.panel{margin-top:25px;padding:25px;background:#0b1125;border:1px solid #42446e;border-radius:12px}
+.panel p{color:#aab5d0;line-height:1.8;margin-top:12px}
+footer{padding:35px 8%;border-top:1px solid #28304c;color:#929fbd;font-size:12px;line-height:2}
+footer a{color:#a895ff;margin-right:15px}
+@media(max-width:700px){
+ header{padding:16px 5%}
+ .menu{display:block}
+ nav{display:none;position:absolute;top:65px;left:0;width:100%;background:#10162a;padding:20px}
+ nav.open{display:flex;flex-direction:column}
+ nav a{padding:12px}
+ .hero{padding:75px 6%}
+ section{padding:60px 6%}
+ .grid{grid-template-columns:1fr}
+ h2{font-size:30px}
+}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="wrap bar">
-    <a class="logo" href="#top">Wens <b>Top Up</b></a>
-    <nav aria-label="Navigasyon">
-      <a href="#sevis">Sèvis</a>
-      <a class="hide-m" href="#kijan">Kijan</a>
-      <a class="hide-m" href="#faq">Kesyon</a>
-      <a href="#kontak">Kontak</a>
-    </nav>
-  </div>
+<div class="logo">WENS <span>TOP UP</span></div>
+<button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav>
+<a href="#home">Accueil</a>
+<a href="#services">Services</a>
+<a href="#updates">Mises à jour</a>
+<a href="#about">À propos</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
-<main id="top">
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <h1>Rechaj jwèt ou,<span>san pèdi tan.</span></h1>
-      <p class="lead">Diamond, UC, Robux, kat kado ak abònman. Chwazi sa w bezwen, epi kòmande dirèk sou WhatsApp.</p>
-      <div class="badges">
-        <span class="badge">Livrezon rapid</span>
-        <span class="badge">Sipò an kreyòl</span>
-        <span class="badge">Kòmand verifye pa moun</span>
-      </div>
-    </div>
+<main>
+<div class="hero" id="home">
+<div class="tag">GAMING • DIGITAL • TECHNOLOGY</div>
+<h1>LEVEL UP<br>YOUR DIGITAL<br><span>WORLD.</span></h1>
+<p>Bienvenue sur WENS TOP UP. Découvrez une plateforme dédiée aux recharges gaming, cartes virtuelles et services numériques.</p>
+<a href="#services" class="btn">Explorer les services →</a>
+</div>
 
-    <div class="builder" aria-labelledby="b-title">
-      <h2 id="b-title">Fè kòmand ou</h2>
-      <p class="sub">3 klik, epi mesaj la prè pou WhatsApp.</p>
-
-      <span class="lbl" id="l-game">1. Ki jwèt oswa sèvis?</span>
-      <div class="chips" id="games" role="group" aria-labelledby="l-game"></div>
-
-      <span class="lbl" id="l-pack">2. Ki kantite?</span>
-      <div class="chips" id="packs" role="group" aria-labelledby="l-pack"></div>
-
-      <label for="pid">3. ID jwè a (oswa imèl kont lan)</label>
-      <input id="pid" type="text" inputmode="text" autocomplete="off" placeholder="Egzanp: 123456789">
-
-      <div class="recap" id="recap" aria-live="polite"></div>
-      <div class="err" id="err" role="alert"></div>
-      <button class="go" id="go" type="button">Voye kòmand sou WhatsApp</button>
-      <p class="note">Pri a konfime sou WhatsApp anvan ou peye. Nou pa pran lajan sou sit sa a.</p>
-    </div>
-  </div>
+<section id="services">
+<div class="tag">NOTRE CATALOGUE</div>
+<h2>Nos <span>services.</span></h2>
+<p class="subtitle">Découvrez les catégories disponibles. Les services non encore opérationnels sont clairement signalés.</p>
+<div class="grid">
+<div class="card"><div class="symbol">◈</div><h3>Free Fire</h3><p>Diamants, pass et contenus gaming.</p><span class="status">Bientôt disponible</span></div>
+<div class="card"><div class="symbol">✦</div><h3>PUBG Mobile</h3><p>UC et contenus virtuels.</p><span class="status">Bientôt disponible</span></div>
+<div class="card"><div class="symbol">⚡</div><h3>Mobile Legends</h3><p>Diamants et passes de jeu.</p><span class="status">Bientôt disponible</span></div>
+<div class="card"><div class="symbol">▣</div><h3>Cartes cadeaux</h3><p>Cartes virtuelles et crédits prépayés.</p><span class="status">Bientôt disponible</span></div>
+<div class="card"><div class="symbol">◎</div><h3>Cartes de paiement</h3><p>Solutions de paiement numériques.</p><span class="status">Bientôt disponible</span></div>
+<div class="card"><div class="symbol">⌘</div><h3>Services digitaux</h3><p>Services et outils numériques.</p><span class="status">Bientôt disponible</span></div>
+</div>
 </section>
 
-<section id="sevis">
-  <div class="wrap">
-    <h2>Sa nou ofri</h2>
-    <p style="color:var(--muted)">Kèk sèvis ki disponib. Si w pa wè sa w bezwen, mande nou sou WhatsApp.</p>
-    <div class="grid">
-      <article class="card big"><div class="ic">💎</div><h3>Rechaj jwèt mobil</h3><p>Free Fire, PUBG Mobile, Mobile Legends, Call of Duty Mobile.</p></article>
-      <article class="card"><div class="ic">🧱</div><h3>Roblox</h3><p>Robux pou kont ou, voye ak ID itilizatè a.</p></article>
-      <article class="card"><div class="ic">🎁</div><h3>Kat kado vityèl</h3><p>Google Play, iTunes, Steam, PlayStation, Xbox.</p></article>
-      <article class="card"><div class="ic">📺</div><h3>Abònman</h3><p>Netflix, Spotify ak lòt sèvis dijital.</p></article>
-    </div>
-  </div>
+<section class="update" id="updates">
+<div class="tag">ACTUALITÉS</div>
+<h2>Mises à <span>jour.</span></h2>
+<div class="panel">
+<strong>WENS TOP UP</strong>
+<p>Bienvenue sur notre nouvelle vitrine officielle. De nouveaux jeux et services seront annoncés progressivement.</p>
+</div>
 </section>
 
-<section id="kijan">
-  <div class="wrap">
-    <h2>Kijan sa mache</h2>
-    <ol class="steps">
-      <li><b>Chwazi</b><span>Sèvi ak fòm nan anwo a pou di nou sa w vle.</span></li>
-      <li><b>Konfime</b><span>Nou reponn sou WhatsApp ak pri a ak mwayen pou peye.</span></li>
-      <li><b>Resevwa</b><span>Apre peman an, nou livre rechaj la oswa kòd la.</span></li>
-    </ol>
-  </div>
+<section id="about">
+<div class="tag">QUI SOMMES-NOUS ?</div>
+<h2>À propos de <span>WENS TOP UP.</span></h2>
+<p class="subtitle">WENS TOP UP est un projet de plateforme numérique consacré aux jeux vidéo, aux cartes virtuelles et aux services digitaux. Notre objectif est de proposer une expérience simple, moderne et accessible sur Android, iPhone, tablette et ordinateur.</p>
 </section>
 
-<section id="faq">
-  <div class="wrap">
-    <h2>Kesyon moun poze</h2>
-    <details><summary>Konbe tan livrezon an pran?</summary><p>Anjeneral nan kèk minit apre peman an konfime. Si gen reta, n ap di w sou WhatsApp.</p></details>
-    <details><summary>Kote m jwenn ID jwè mwen?</summary><p>Louvri jwèt la, ale nan pwofil ou. ID a parèt anba non ou. Si w bloke, voye nou yon mesaj, n ap ede w.</p></details>
-    <details><summary>Ki mwayen pou m peye?</summary><p>Nou ba w detay yo sou WhatsApp lè nou konfime kòmand lan.</p></details>
-    <details><summary>Èske m ka mande yon bagay ki pa nan lis la?</summary><p>Wi. Ekri nou sou WhatsApp epi di nou sa w bezwen.</p></details>
-  </div>
-</section>
-
-<section id="kontak">
-  <div class="wrap">
-    <div class="contact">
-      <h2>Ou gen yon kesyon?</h2>
-      <p>Ekri nou, n ap reponn nan pi bon tan.</p>
-      <a class="btn" id="wa-direct" href="#">Ekri nou sou WhatsApp</a>
-    </div>
-  </div>
+<section id="contact">
+<div class="tag">ASSISTANCE</div>
+<h2>Contact <span>WENS TOP UP.</span></h2>
+<p class="subtitle">Une question, une demande ou une réclamation ? Écris-nous directement sur WhatsApp.</p>
+<div class="panel">
+<p style="margin-top:0">WhatsApp : <strong>+509 3216 7692</strong></p>
+<a class="btn" href="https://wa.me/50932167692?text=Bonjour%20WENS%20TOP%20UP" target="_blank" rel="noopener">Écrire sur WhatsApp →</a>
+</div>
 </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <span>© <span id="yr"></span> Wens Top Up</span>
-    <span>Rechaj jwèt, kat vityèl, sèvis dijital.</span>
-  </div>
+<p>© 2026 WENS TOP UP — Tous droits réservés.</p>
+<p><a href="terms.html">Conditions d'utilisation</a><a href="privacy.html">Confidentialité</a></p>
+<p>Version vitrine : aucune commande ni aucun paiement n'est activé.</p>
 </footer>
 
 <script>
-/* ====== SÈL BAGAY OU DWE CHANJE ======
-   Mete nimewo WhatsApp ou a, ak kòd peyi a, san + ni espas.
-   Egzanp pou Ayiti: "50937000000" */
-const WHATSAPP_NUMBER = "509XXXXXXXX";
-/* ===================================== */
-
-const CATALOG = {
-  "Free Fire":        ["100 Diamonds","310 Diamonds","520 Diamonds","1060 Diamonds","Membership"],
-  "PUBG Mobile":      ["60 UC","325 UC","660 UC","1800 UC"],
-  "Mobile Legends":   ["86 Diamonds","172 Diamonds","257 Diamonds","706 Diamonds"],
-  "Roblox":           ["400 Robux","800 Robux","1700 Robux","4500 Robux"],
-  "Kat kado":         ["Google Play","iTunes","Steam","PlayStation","Xbox"],
-  "Abònman":          ["Netflix","Spotify","Lòt (mande nou)"]
-};
-
-const state = { game: null, pack: null };
-const $ = id => document.getElementById(id);
-const gamesEl = $("games"), packsEl = $("packs"), recap = $("recap"), err = $("err");
-
-function chip(label, pressed, onClick){
-  const b = document.createElement("button");
-  b.type = "button"; b.className = "chip"; b.textContent = label;
-  b.setAttribute("aria-pressed", pressed ? "true" : "false");
-  b.addEventListener("click", onClick);
-  return b;
-}
-
-function renderGames(){
-  gamesEl.innerHTML = "";
-  Object.keys(CATALOG).forEach(g => gamesEl.appendChild(
-    chip(g, state.game === g, () => { state.game = g; state.pack = null; err.textContent = ""; renderGames(); renderPacks(); updateRecap(); })
-  ));
-}
-
-function renderPacks(){
-  packsEl.innerHTML = "";
-  if(!state.game){
-    const p = document.createElement("span");
-    p.style.cssText = "font-size:.9rem;color:#5a548f";
-    p.textContent = "Chwazi yon jwèt anvan.";
-    packsEl.appendChild(p); return;
-  }
-  CATALOG[state.game].forEach(k => packsEl.appendChild(
-    chip(k, state.pack === k, () => { state.pack = k; err.textContent = ""; renderPacks(); updateRecap(); })
-  ));
-}
-
-function updateRecap(){
-  recap.textContent = state.game && state.pack
-    ? "Kòmand ou: " + state.game + " – " + state.pack
-    : "Chwazi yon jwèt ak yon kantite pou w wè rezime a.";
-}
-
-function waLink(text){
-  return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
-}
-function numberReady(){ return /^\d{8,15}$/.test(WHATSAPP_NUMBER); }
-
-$("go").addEventListener("click", () => {
-  const id = $("pid").value.trim();
-  if(!state.game){ err.textContent = "Chwazi yon jwèt oswa yon sèvis."; return; }
-  if(!state.pack){ err.textContent = "Chwazi yon kantite."; return; }
-  if(!id){ err.textContent = "Ekri ID jwè a oswa imèl kont lan."; $("pid").focus(); return; }
-  if(!numberReady()){ err.textContent = "Nimewo WhatsApp la poko mete nan sit la."; return; }
-  err.textContent = "";
-  const msg = "Bonjou Wens Top Up, mwen vle kòmande:\n" +
-    "Jwèt/Sèvis: " + state.game + "\n" +
-    "Kantite: " + state.pack + "\n" +
-    "ID/Kont: " + id + "\n" +
-    "Tanpri konfime pri a.";
-  window.open(waLink(msg), "_blank", "noopener");
-});
-
-$("wa-direct").addEventListener("click", e => {
-  e.preventDefault();
-  if(!numberReady()){ alert("Nimewo WhatsApp la poko mete nan sit la."); return; }
-  window.open(waLink("Bonjou Wens Top Up, mwen gen yon kesyon."), "_blank", "noopener");
-});
-
-$("yr").textContent = new Date().getFullYear();
-renderGames(); renderPacks(); updateRecap();
+document.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('nav').classList.remove('open')})});
 </script>
+
 </body>
 </html>
